@@ -1695,10 +1695,6 @@ Feel free to extend this app in any way you like. Here are some ideas for next s
 - Restrict chat to user-selected documents
 - Perform RAG on images using CLIP embeddings
 
-## 💬 Feedback and issues
-
-Please file feedback and issues on the [on this repo's issue board](https://github.com/supabase-community/chatgpt-your-files/issues/new/choose).
-
 ## 🔗 Supabase Vector resources
 
 - [Supabase AI & Vector](https://supabase.com/docs/guides/ai)
