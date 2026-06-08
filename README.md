@@ -13,12 +13,6 @@ Create a production-ready MVP for securely chatting with your documents.
 - **REST API:** Expose a flexible REST API that we’ll consume to build the interactive front-end.
 - **Row-level Security:** Secure all of your user data user data with production-ready row-level security.
 
-## 🎥 YouTube video
-
-This entire workshop was recorded as a YouTube video. Feel free to watch it here:
-
-https://www.youtube.com/watch?v=ibzlEQmgPPY
-
 ## 📄 Workshop Instructions
 
 Thanks for joining! Let's dive in.
